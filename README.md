@@ -16,6 +16,9 @@ I am building practical skills in defensive security, networking, Linux, virtual
 | [04. Linux Basics and Log Analysis](04-logs-and-analysis/README.md) | Linux command-line fundamentals and log analysis | `/var/log`, `syslog`, authentication logs, `grep`, `tail`, successful and failed SSH events | Completed |
 | [05. Windows Logs & Event Viewer](05-windows-logs-event-viewer/README.md) | Windows Security log investigation | Event Viewer, Event IDs 4624 and 4625, custom views, authentication event details | Completed |
 | [06. Understanding Logs and Log Analysis](06-understanding-logs-and-log-analysis/README.md) | Log sources, Apache access-log analysis, suspicious activity, and baselines | Log types, Apache fields, SQL injection indicators, HTTP status codes, baseline analysis | Completed |
+| [07. Malware Types and Common Attacks](07-malware-types-and-common-attacks/README.md) | Malware and attack detection | Malware families, phishing, DoS/DDoS, brute force, ransomware, detection indicators | Completed (sixth malware type pending) |
+| [08. Cyber Kill Chain and MITRE ATT&CK](08-cyber-kill-chain-and-mitre-attack/README.md) | Adversary behavior and attack frameworks | Seven kill chain stages, ATT&CK tactics, T1110, SolarWinds case study | Completed |
+| [09. Network Traffic Analysis](09-network-traffic-analysis/README.md) | Wireshark and packet inspection | HTTP, TCP, TLS, ARP, display filters, suspicious traffic indicators | Completed (some filter and credential examples not evidenced) |
 
 ## Repository Structure
 
@@ -32,7 +35,13 @@ SOC-analyst-Foundation/
 │   └── README.md
 ├── 05-windows-logs-event-viewer/
 │   └── README.md
-└── 06-understanding-logs-and-log-analysis/
+├── 06-understanding-logs-and-log-analysis/
+│   └── README.md
+├── 07-malware-types-and-common-attacks/
+│   └── README.md
+├── 08-cyber-kill-chain-and-mitre-attack/
+│   └── README.md
+└── 09-network-traffic-analysis/
     └── README.md
 ```
 
