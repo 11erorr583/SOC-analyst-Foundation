@@ -20,7 +20,6 @@ I am building practical skills in defensive security, networking, Linux, virtual
 | [08. Cyber Kill Chain and MITRE ATT&CK](08-cyber-kill-chain-and-mitre-attack/README.md) | Adversary behavior and attack frameworks | Seven kill chain stages, ATT&CK tactics, T1110, SolarWinds case study | Completed |
 | [09. Network Traffic Analysis](09-network-traffic-analysis/README.md) | Wireshark and packet inspection | HTTP, TCP, TLS, ARP, display filters, suspicious traffic indicators | Completed (some filter and credential examples not evidenced) |
 | [10. Introduction to SIEM](10-introduction-to-siem/README.md) | SIEM concepts and Wazuh Cloud exploration | Log collection, correlation, alerting, dashboards, TryHackMe practice | Partially complete (dashboard/log ingestion and room completion proof pending) |
-
 | [11. SIEM Log Ingestion and Searches](11-siem-log-ingestion-and-searches/README.md) | SIEM Log Ingestion and Searches | Log ingestion and SPL | Completed (10/10) |
 | [12. SIEM Dashboards and Alerts](12-siem-dashboards-and-alerts/README.md) | SIEM Dashboards and Alerts | Visualization and detection rules | Completed (9/10) |
 | [13. Phishing Email Analysis](13-phishing-email-analysis/README.md) | Phishing Email Analysis | Email headers and attachments | Completed (8/10) |
