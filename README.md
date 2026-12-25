@@ -21,6 +21,14 @@ I am building practical skills in defensive security, networking, Linux, virtual
 | [09. Network Traffic Analysis](09-network-traffic-analysis/README.md) | Wireshark and packet inspection | HTTP, TCP, TLS, ARP, display filters, suspicious traffic indicators | Completed (some filter and credential examples not evidenced) |
 | [10. Introduction to SIEM](10-introduction-to-siem/README.md) | SIEM concepts and Wazuh Cloud exploration | Log collection, correlation, alerting, dashboards, TryHackMe practice | Partially complete (dashboard/log ingestion and room completion proof pending) |
 
+| [11. SIEM Log Ingestion and Searches](11-siem-log-ingestion-and-searches/README.md) | SIEM Log Ingestion and Searches | Log ingestion and SPL | Completed (10/10) |
+| [12. SIEM Dashboards and Alerts](12-siem-dashboards-and-alerts/README.md) | SIEM Dashboards and Alerts | Visualization and detection rules | Completed (9/10) |
+| [13. Phishing Email Analysis](13-phishing-email-analysis/README.md) | Phishing Email Analysis | Email headers and attachments | Completed (8/10) |
+| [14. Threat Intelligence and IOCs](14-threat-intelligence-and-iocs/README.md) | Threat Intelligence and IOCs | IOC enrichment and reputation | Completed (10/10) |
+| [16. Incident Response Process](16-incident-response-process/README.md) | Incident Response Process | Containment and escalation | Completed (10/10) |
+| [17. Hands-on SOC Investigation](17-hands-on-soc-investigation/README.md) | Hands-on SOC Investigation | Alert triage and case closure | Completed (9/10) |
+| [18. Capstone Incident Investigation](18-capstone-incident-investigation/README.md) | Capstone Incident Investigation | Phishing, Sysmon and ATT&CK | Completed (10/10) |
+
 ## Repository Structure
 
 ```text
@@ -44,7 +52,21 @@ SOC-analyst-Foundation/
 │   └── README.md
 ├── 09-network-traffic-analysis/
 │   └── README.md
-└── 10-introduction-to-siem/
+├── 10-introduction-to-siem/
+│   └── README.md
+├── 11-siem-log-ingestion-and-searches/
+│   └── README.md
+├── 12-siem-dashboards-and-alerts/
+│   └── README.md
+├── 13-phishing-email-analysis/
+│   └── README.md
+├── 14-threat-intelligence-and-iocs/
+│   └── README.md
+├── 16-incident-response-process/
+│   └── README.md
+├── 17-hands-on-soc-investigation/
+│   └── README.md
+└── 18-capstone-incident-investigation/
     └── README.md
 ```
 
@@ -52,7 +74,11 @@ Supporting task reports and evidence are organized in their corresponding folder
 
 ## Tools and Platforms Used
 
-- TryHackMe
+- TryHackMe (including SOC Simulator)
+- Splunk and SPL
+- Thunderbird
+- VirusTotal, ThreatFox, Feodo Tracker, SSL Blacklist and Cisco Talos
+- Sysmon and MITRE ATT&CK
 - Oracle VirtualBox
 - Kali Linux
 - Windows Event Viewer
