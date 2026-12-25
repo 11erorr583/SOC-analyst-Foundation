@@ -19,6 +19,7 @@ I am building practical skills in defensive security, networking, Linux, virtual
 | [07. Malware Types and Common Attacks](07-malware-types-and-common-attacks/README.md) | Malware and attack detection | Malware families, phishing, DoS/DDoS, brute force, ransomware, detection indicators | Completed (sixth malware type pending) |
 | [08. Cyber Kill Chain and MITRE ATT&CK](08-cyber-kill-chain-and-mitre-attack/README.md) | Adversary behavior and attack frameworks | Seven kill chain stages, ATT&CK tactics, T1110, SolarWinds case study | Completed |
 | [09. Network Traffic Analysis](09-network-traffic-analysis/README.md) | Wireshark and packet inspection | HTTP, TCP, TLS, ARP, display filters, suspicious traffic indicators | Completed (some filter and credential examples not evidenced) |
+| [10. Introduction to SIEM](10-introduction-to-siem/README.md) | SIEM concepts and Wazuh Cloud exploration | Log collection, correlation, alerting, dashboards, TryHackMe practice | Partially complete (dashboard/log ingestion and room completion proof pending) |
 
 ## Repository Structure
 
@@ -41,7 +42,9 @@ SOC-analyst-Foundation/
 │   └── README.md
 ├── 08-cyber-kill-chain-and-mitre-attack/
 │   └── README.md
-└── 09-network-traffic-analysis/
+├── 09-network-traffic-analysis/
+│   └── README.md
+└── 10-introduction-to-siem/
     └── README.md
 ```
 
@@ -54,6 +57,7 @@ Supporting task reports and evidence are organized in their corresponding folder
 - Kali Linux
 - Windows Event Viewer
 - Windows Command Prompt and PowerShell
+- Wazuh Cloud (console exploration; functioning SIEM not yet verified)
 - WHOIS and DNS lookup utilities
 - Linux shell utilities: `ls`, `cd`, `cat`, `tail`, `grep`, and `journalctl`
 
@@ -68,6 +72,8 @@ Supporting task reports and evidence are organized in their corresponding folder
 - Practiced Linux navigation and log inspection, reviewed common Linux log locations, and filtered successful and failed authentication events in sample SSH-style logs using `grep`.
 - Practiced Windows Event Viewer navigation, created custom views for authentication Event IDs, and reviewed the fields recorded in a failed-logon investigation.
 - Practiced Windows investigation and logrotate configuration review on TryHackMe, documented common log sources, analyzed Apache access-log fields, identified SQL-injection indicators, and explained baseline-based anomaly detection.
+
+- Studied SIEM ingestion, event correlation, alerting and dashboards; recorded TryHackMe SIEM practice and access to the Wazuh Cloud console, with operational log ingestion pending verification.
 
 ## Scope and Responsible Use
 
